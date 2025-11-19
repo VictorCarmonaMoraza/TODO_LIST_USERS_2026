@@ -12,7 +12,7 @@ class User(db.Model):
         self.password = password
 
     def __repr__(self):
-        return f"<User {self.username}>"
+        return f"<User {self.id} - {self.username} - {self.password}>"
 
 
 class Todo(db.Model):
@@ -31,4 +31,4 @@ class Todo(db.Model):
         self.state = state
 
     def __repr__(self):
-        return f"<Todo {self.title}>"
+        return f"<Todo {self.id} - {self.title}-{self.state}-{self.created_by} - {self.desc}>"
